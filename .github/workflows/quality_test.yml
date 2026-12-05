@@ -15,7 +15,7 @@ on:
       - "LICENSE"
       - ".gitignore"
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0 * * 1"
   workflow_dispatch:
 
 name: Quality Check
@@ -28,8 +28,14 @@ jobs:
   quality_check:
     name: Quality Check
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Atlas check
+        run: npx --yes @dogfood-lab/atlas@1.28.0 check
       - uses: dtolnay/rust-toolchain@stable
       - name: Install cargo-audit
         run: cargo install cargo-audit --locked
