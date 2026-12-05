@@ -1,0 +1,70 @@
+summary: ""
+boundaries:
+  - name: .cargo
+    globs:
+      - .cargo/**
+    role: config
+  - name: .cargo-husky
+    globs:
+      - .cargo-husky/**
+    role: config
+  - name: .ci-config
+    globs:
+      - .ci-config/**
+    role: config
+  - name: .devcontainer
+    globs:
+      - .devcontainer/*
+    role: config
+  - name: .github
+    globs:
+      - .github/**
+    role: config
+  - name: assets
+    globs:
+      - assets/**
+    role: data
+  - name: benches
+    globs:
+      - benches/**
+    role: code
+  - name: mpt-crypto
+    globs:
+      - internal/mpt-crypto/**
+    role: code
+  - name: mpt-crypto-sys
+    globs:
+      - internal/mpt-crypto-sys/**
+    role: code
+  - name: playground
+    globs:
+      - .devcontainer/playground/**
+    role: code
+  - name: proptest-regressions
+    globs:
+      - proptest-regressions/**
+    role: docs
+  - name: root
+    globs:
+      - "*"
+    role: config
+  - name: rp2040
+    globs:
+      - examples/rp2040/**
+    role: code
+  - name: src
+    globs:
+      - src/**
+    role: code
+  - name: std
+    globs:
+      - examples/std/**
+    role: code
+  - name: tests
+    globs:
+      - tests/**
+    role: test
+  - name: xrpl-rust-macros
+    globs:
+      - xrpl-rust-macros/**
+    role: code

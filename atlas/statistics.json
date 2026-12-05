@@ -1,0 +1,1551 @@
+{
+  "authorship": {
+    "parts": [],
+    "places": []
+  },
+  "boundaries": [
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".cargo",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".cargo-husky",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".ci-config",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".devcontainer",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".github",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "assets",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "benches",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "mpt-crypto",
+      "qualifyingSourceCommits": 1,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "mpt-crypto"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "mpt-crypto-sys",
+      "qualifyingSourceCommits": 2,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "playground",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "proptest-regressions",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "root",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "rp2040",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [
+          "tests"
+        ],
+        "importsOnly": [
+          "benches"
+        ]
+      },
+      "cohesion": 0.523679,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "src",
+      "qualifyingSourceCommits": 17,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "std",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [
+          "src"
+        ],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": 0.107623,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "tests",
+      "qualifyingSourceCommits": 14,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "xrpl-rust-macros",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    }
+  ],
+  "churn": {
+    "definition": "commits is how many commits in the window touch the file, including merges and commits dropped from coupling. lines is added plus deleted in those commits.",
+    "files": [
+      {
+        "commits": 2,
+        "lines": 26,
+        "path": ".cargo/audit.toml"
+      },
+      {
+        "commits": 5,
+        "lines": 29,
+        "path": ".ci-config/xrpld.cfg"
+      },
+      {
+        "commits": 1,
+        "lines": 60,
+        "path": ".coderabbit.yaml"
+      },
+      {
+        "commits": 1,
+        "lines": 10,
+        "path": ".devcontainer/Dockerfile"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": ".devcontainer/devcontainer.json"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": ".devcontainer/docker-compose.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 30,
+        "path": ".github/dependabot.yml"
+      },
+      {
+        "commits": 2,
+        "lines": 17,
+        "path": ".github/workflows/build_and_lint.yml"
+      },
+      {
+        "commits": 10,
+        "lines": 133,
+        "path": ".github/workflows/integration_test.yml"
+      },
+      {
+        "commits": 2,
+        "lines": 63,
+        "path": ".github/workflows/publish.yml"
+      },
+      {
+        "commits": 4,
+        "lines": 28,
+        "path": ".github/workflows/quality_test.yml"
+      },
+      {
+        "commits": 3,
+        "lines": 80,
+        "path": ".github/workflows/unit_test.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 14,
+        "path": ".github/xrpld-image.env"
+      },
+      {
+        "commits": 4,
+        "lines": 24,
+        "path": ".gitignore"
+      },
+      {
+        "commits": 1,
+        "lines": 48,
+        "path": ".pre-commit-config.yaml"
+      },
+      {
+        "commits": 14,
+        "lines": 65,
+        "path": "CHANGELOG.md"
+      },
+      {
+        "commits": 2,
+        "lines": 36,
+        "path": "CONTRIBUTING.md"
+      },
+      {
+        "commits": 6,
+        "lines": 38,
+        "path": "Cargo.toml"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "LICENSE"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": "README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 26,
+        "path": "SECURITY.md"
+      },
+      {
+        "commits": 2,
+        "lines": 19,
+        "path": "codecov.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "internal/mpt-crypto-sys/.gitignore"
+      },
+      {
+        "commits": 1,
+        "lines": 28,
+        "path": "internal/mpt-crypto-sys/Cargo.toml"
+      },
+      {
+        "commits": 1,
+        "lines": 223,
+        "path": "internal/mpt-crypto-sys/README.md"
+      },
+      {
+        "commits": 2,
+        "lines": 265,
+        "path": "internal/mpt-crypto-sys/build.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 76,
+        "path": "internal/mpt-crypto-sys/scripts/fetch_upstream.sh"
+      },
+      {
+        "commits": 1,
+        "lines": 54,
+        "path": "internal/mpt-crypto-sys/scripts/regenerate_bindings.sh"
+      },
+      {
+        "commits": 3,
+        "lines": 1409,
+        "path": "internal/mpt-crypto-sys/src/bindings.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 18,
+        "path": "internal/mpt-crypto-sys/src/lib.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 199,
+        "path": "internal/mpt-crypto-sys/tests/smoke.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 53,
+        "path": "internal/mpt-crypto-sys/vendor/include/mpt_protocol.h"
+      },
+      {
+        "commits": 1,
+        "lines": 929,
+        "path": "internal/mpt-crypto-sys/vendor/include/secp256k1.h"
+      },
+      {
+        "commits": 2,
+        "lines": 833,
+        "path": "internal/mpt-crypto-sys/vendor/include/secp256k1_mpt.h"
+      },
+      {
+        "commits": 2,
+        "lines": 919,
+        "path": "internal/mpt-crypto-sys/vendor/include/utility/mpt_utility.h"
+      },
+      {
+        "commits": 1,
+        "lines": 23,
+        "path": "internal/mpt-crypto/Cargo.toml"
+      },
+      {
+        "commits": 2,
+        "lines": 227,
+        "path": "internal/mpt-crypto/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 44,
+        "path": "internal/mpt-crypto/src/commit.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 136,
+        "path": "internal/mpt-crypto/src/context.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 193,
+        "path": "internal/mpt-crypto/src/encrypt.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "internal/mpt-crypto/src/error.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 145,
+        "path": "internal/mpt-crypto/src/homomorphic.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 108,
+        "path": "internal/mpt-crypto/src/keypair.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 46,
+        "path": "internal/mpt-crypto/src/lib.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 256,
+        "path": "internal/mpt-crypto/src/prove.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 158,
+        "path": "internal/mpt-crypto/src/types.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 316,
+        "path": "internal/mpt-crypto/src/verify.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1205,
+        "path": "internal/mpt-crypto/tests/integration.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "proptest-regressions/models/transactions/account_delete.txt"
+      },
+      {
+        "commits": 1,
+        "lines": 33,
+        "path": "src/_serde/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/asynch/clients/async_client.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 91,
+        "path": "src/asynch/clients/exceptions.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 33,
+        "path": "src/asynch/clients/json_rpc/exceptions.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 148,
+        "path": "src/asynch/clients/websocket/exceptions.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 121,
+        "path": "src/asynch/transaction/exceptions.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 288,
+        "path": "src/asynch/transaction/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 337,
+        "path": "src/asynch/transaction/submit_and_wait.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/asynch/wallet/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1142,
+        "path": "src/confidential.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 9,
+        "path": "src/constants.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 26,
+        "path": "src/core/binarycodec/binary_wrappers.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 4404,
+        "path": "src/core/binarycodec/definitions/definitions.json"
+      },
+      {
+        "commits": 2,
+        "lines": 673,
+        "path": "src/core/binarycodec/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/deposit-preauth-tx-binary.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/deposit-preauth-tx-meta-binary.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/deposit-preauth-tx.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/iou-tests.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/ledger-full-38129.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/ledger-full-40000.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/core/binarycodec/test_data/x-codec-fixtures.json"
+      },
+      {
+        "commits": 1,
+        "lines": 37,
+        "path": "src/core/binarycodec/types/amount.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 41,
+        "path": "src/core/binarycodec/types/hash.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "src/core/binarycodec/types/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 33,
+        "path": "src/core/keypairs/algorithms.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 5,
+        "path": "src/core/keypairs/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 22,
+        "path": "src/lib.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "src/models/amount/issued_currency_amount.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 327,
+        "path": "src/models/amount/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 125,
+        "path": "src/models/amount/mpt_amount.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 160,
+        "path": "src/models/amount/xrp_amount.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 19,
+        "path": "src/models/credential_authorization.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "src/models/currency/issued_currency.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 140,
+        "path": "src/models/currency/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 69,
+        "path": "src/models/currency/mpt_currency.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 29,
+        "path": "src/models/exceptions.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "src/models/ledger/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/models/ledger/objects/account_root.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 249,
+        "path": "src/models/ledger/objects/credential.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 379,
+        "path": "src/models/ledger/objects/deposit_preauth.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 137,
+        "path": "src/models/ledger/objects/did.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 262,
+        "path": "src/models/ledger/objects/loan.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 201,
+        "path": "src/models/ledger/objects/loan_broker.rs"
+      },
+      {
+        "commits": 7,
+        "lines": 36,
+        "path": "src/models/ledger/objects/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 301,
+        "path": "src/models/ledger/objects/mptoken.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 531,
+        "path": "src/models/ledger/objects/mptoken_issuance.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 258,
+        "path": "src/models/ledger/objects/oracle.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 298,
+        "path": "src/models/ledger/objects/permissioned_domain.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 501,
+        "path": "src/models/ledger/objects/vault.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/models/mod.rs"
+      },
+      {
+        "commits": 7,
+        "lines": 54,
+        "path": "src/models/requests/account_objects.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 150,
+        "path": "src/models/requests/deposit_authorize.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 337,
+        "path": "src/models/requests/generic_request.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 136,
+        "path": "src/models/requests/get_aggregate_price.rs"
+      },
+      {
+        "commits": 5,
+        "lines": 899,
+        "path": "src/models/requests/ledger_entry.rs"
+      },
+      {
+        "commits": 5,
+        "lines": 49,
+        "path": "src/models/requests/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 330,
+        "path": "src/models/requests/vault_info.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 110,
+        "path": "src/models/results/get_aggregate_price.rs"
+      },
+      {
+        "commits": 4,
+        "lines": 63,
+        "path": "src/models/results/mod.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 10,
+        "path": "src/models/results/server_state.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 222,
+        "path": "src/models/results/vault_info.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 150,
+        "path": "src/models/transactions/account_delete.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 25,
+        "path": "src/models/transactions/account_set.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 679,
+        "path": "src/models/transactions/clawback.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 296,
+        "path": "src/models/transactions/confidential_mpt_clawback.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 191,
+        "path": "src/models/transactions/confidential_mpt_constants.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 420,
+        "path": "src/models/transactions/confidential_mpt_convert.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 326,
+        "path": "src/models/transactions/confidential_mpt_convert_back.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 227,
+        "path": "src/models/transactions/confidential_mpt_merge_inbox.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 401,
+        "path": "src/models/transactions/confidential_mpt_send.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 296,
+        "path": "src/models/transactions/credential_accept.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 537,
+        "path": "src/models/transactions/credential_create.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 477,
+        "path": "src/models/transactions/credential_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 659,
+        "path": "src/models/transactions/deposit_preauth.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 172,
+        "path": "src/models/transactions/did_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 465,
+        "path": "src/models/transactions/did_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 40,
+        "path": "src/models/transactions/escrow_finish.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 50,
+        "path": "src/models/transactions/exceptions.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 682,
+        "path": "src/models/transactions/loan_broker_cover_clawback.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 474,
+        "path": "src/models/transactions/loan_broker_cover_deposit.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 650,
+        "path": "src/models/transactions/loan_broker_cover_withdraw.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 300,
+        "path": "src/models/transactions/loan_broker_delete.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1059,
+        "path": "src/models/transactions/loan_broker_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 282,
+        "path": "src/models/transactions/loan_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 395,
+        "path": "src/models/transactions/loan_manage.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 470,
+        "path": "src/models/transactions/loan_pay.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1518,
+        "path": "src/models/transactions/loan_set.rs"
+      },
+      {
+        "commits": 10,
+        "lines": 309,
+        "path": "src/models/transactions/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 312,
+        "path": "src/models/transactions/mptoken_authorize.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 941,
+        "path": "src/models/transactions/mptoken_issuance_create.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 179,
+        "path": "src/models/transactions/mptoken_issuance_destroy.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 1457,
+        "path": "src/models/transactions/mptoken_issuance_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 279,
+        "path": "src/models/transactions/oracle_delete.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1033,
+        "path": "src/models/transactions/oracle_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 34,
+        "path": "src/models/transactions/payment.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 35,
+        "path": "src/models/transactions/payment_channel_claim.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 353,
+        "path": "src/models/transactions/permissioned_domain_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 810,
+        "path": "src/models/transactions/permissioned_domain_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 593,
+        "path": "src/models/transactions/vault_clawback.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 193,
+        "path": "src/models/transactions/vault_common.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1213,
+        "path": "src/models/transactions/vault_create.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 416,
+        "path": "src/models/transactions/vault_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 369,
+        "path": "src/models/transactions/vault_deposit.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 445,
+        "path": "src/models/transactions/vault_set.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 680,
+        "path": "src/models/transactions/vault_withdraw.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": "src/models/transactions/xchain_claim.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 4,
+        "path": "src/signing/exceptions.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 1237,
+        "path": "src/signing/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 13,
+        "path": "src/transaction/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 14,
+        "path": "src/utils/exceptions.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/utils/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 812,
+        "path": "src/utils/mptoken_metadata.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 298,
+        "path": "src/utils/test_data/mptoken_metadata_encode_decode.json"
+      },
+      {
+        "commits": 1,
+        "lines": 562,
+        "path": "src/utils/test_data/mptoken_metadata_validation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/utils/test_data/transaction_jsons/nftokenmint_response1.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/utils/test_data/transaction_jsons/nftokenmint_response2.json"
+      },
+      {
+        "commits": 2,
+        "lines": 28,
+        "path": "src/utils/testing.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/utils/txn_parser/test_data/offer_created.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": "src/utils/txn_parser/test_data/payment_iou.json"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": "src/utils/txn_parser/utils/balance_parser.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 59,
+        "path": "src/utils/txn_parser/utils/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 57,
+        "path": "src/wallet/mod.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 46,
+        "path": "tests/cli_integration.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 39,
+        "path": "tests/common/constants.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 286,
+        "path": "tests/common/lending_protocol.rs"
+      },
+      {
+        "commits": 8,
+        "lines": 441,
+        "path": "tests/common/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 130,
+        "path": "tests/common/vault.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 49,
+        "path": "tests/requests/deposit_authorized.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 76,
+        "path": "tests/requests/generic_request.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 151,
+        "path": "tests/requests/get_aggregate_price.rs"
+      },
+      {
+        "commits": 4,
+        "lines": 306,
+        "path": "tests/requests/ledger_entry.rs"
+      },
+      {
+        "commits": 4,
+        "lines": 4,
+        "path": "tests/requests/mod.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 300,
+        "path": "tests/requests/vault_info.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 168,
+        "path": "tests/test_utils.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 66,
+        "path": "tests/transactions/account_delete.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 152,
+        "path": "tests/transactions/account_set.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 425,
+        "path": "tests/transactions/clawback.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 1714,
+        "path": "tests/transactions/confidential_mpt.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 542,
+        "path": "tests/transactions/credential.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 117,
+        "path": "tests/transactions/deposit_preauth.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 147,
+        "path": "tests/transactions/did_delete.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 200,
+        "path": "tests/transactions/did_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 86,
+        "path": "tests/transactions/escrow_finish.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 2280,
+        "path": "tests/transactions/lending_protocol.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 244,
+        "path": "tests/transactions/lending_protocol_v1_1.rs"
+      },
+      {
+        "commits": 11,
+        "lines": 21,
+        "path": "tests/transactions/mod.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 37,
+        "path": "tests/transactions/mptoken_authorize.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 443,
+        "path": "tests/transactions/mptoken_issuance_create.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 35,
+        "path": "tests/transactions/mptoken_issuance_destroy.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 785,
+        "path": "tests/transactions/mptoken_issuance_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 122,
+        "path": "tests/transactions/oracle_delete.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 590,
+        "path": "tests/transactions/oracle_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 67,
+        "path": "tests/transactions/payment.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 121,
+        "path": "tests/transactions/payment_channel_claim.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 107,
+        "path": "tests/transactions/payment_mpt.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 737,
+        "path": "tests/transactions/permissioned_domain.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 32,
+        "path": "tests/transactions/set_regular_key.rs"
+      },
+      {
+        "commits": 3,
+        "lines": 135,
+        "path": "tests/transactions/submit_and_wait.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 22,
+        "path": "tests/transactions/sync_wrappers.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 227,
+        "path": "tests/transactions/vault_clawback.rs"
+      },
+      {
+        "commits": 2,
+        "lines": 380,
+        "path": "tests/transactions/vault_create.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 73,
+        "path": "tests/transactions/vault_deposit.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 117,
+        "path": "tests/transactions/vault_set.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 3,
+        "path": "tests/transactions/vault_withdraw.rs"
+      },
+      {
+        "commits": 1,
+        "lines": 36,
+        "path": "xrpl-rust-macros/src/lib.rs"
+      }
+    ]
+  },
+  "confidence": {
+    "level": "low",
+    "reason": "fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions"
+  },
+  "generatedAt": "2026-12-05T20:42:50.461Z",
+  "generatedFrom": {
+    "commit": "d0624cd9868e385fb9ecf5879cde296f8f52cc52"
+  },
+  "packageImports": {
+    "filesWithLeftOutImports": 0,
+    "importSitesNotPackageNames": 0,
+    "importSitesPackageInternal": 0,
+    "importSitesResolvedInRepository": 0,
+    "namesLeftOut": {},
+    "namesLeftOutOmitted": 0
+  },
+  "pairs": [
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "src/models/requests/account_objects.rs",
+      "either": 6,
+      "shared": 6,
+      "strength": 1
+    },
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "src/models/requests/ledger_entry.rs",
+      "either": 7,
+      "shared": 4,
+      "strength": 0.571429
+    },
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "src/models/requests/mod.rs",
+      "either": 7,
+      "shared": 4,
+      "strength": 0.571429
+    },
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "src/models/transactions/mod.rs",
+      "either": 8,
+      "shared": 6,
+      "strength": 0.75
+    },
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "tests/common/mod.rs",
+      "either": 7,
+      "shared": 5,
+      "strength": 0.714286
+    },
+    {
+      "a": "src/models/ledger/objects/mod.rs",
+      "b": "tests/transactions/mod.rs",
+      "either": 9,
+      "shared": 6,
+      "strength": 0.666667
+    },
+    {
+      "a": "src/models/requests/account_objects.rs",
+      "b": "src/models/requests/ledger_entry.rs",
+      "either": 7,
+      "shared": 4,
+      "strength": 0.571429
+    },
+    {
+      "a": "src/models/requests/account_objects.rs",
+      "b": "src/models/requests/mod.rs",
+      "either": 7,
+      "shared": 4,
+      "strength": 0.571429
+    },
+    {
+      "a": "src/models/requests/account_objects.rs",
+      "b": "src/models/transactions/mod.rs",
+      "either": 8,
+      "shared": 6,
+      "strength": 0.75
+    },
+    {
+      "a": "src/models/requests/account_objects.rs",
+      "b": "tests/common/mod.rs",
+      "either": 7,
+      "shared": 5,
+      "strength": 0.714286
+    },
+    {
+      "a": "src/models/requests/account_objects.rs",
+      "b": "tests/transactions/mod.rs",
+      "either": 9,
+      "shared": 6,
+      "strength": 0.666667
+    },
+    {
+      "a": "src/models/requests/ledger_entry.rs",
+      "b": "src/models/requests/mod.rs",
+      "either": 6,
+      "shared": 4,
+      "strength": 0.666667
+    },
+    {
+      "a": "src/models/requests/ledger_entry.rs",
+      "b": "src/models/transactions/mod.rs",
+      "either": 8,
+      "shared": 5,
+      "strength": 0.625
+    },
+    {
+      "a": "src/models/requests/ledger_entry.rs",
+      "b": "tests/common/mod.rs",
+      "either": 7,
+      "shared": 4,
+      "strength": 0.571429
+    },
+    {
+      "a": "src/models/requests/ledger_entry.rs",
+      "b": "tests/transactions/mod.rs",
+      "either": 9,
+      "shared": 5,
+      "strength": 0.555556
+    },
+    {
+      "a": "src/models/transactions/mod.rs",
+      "b": "tests/common/mod.rs",
+      "either": 8,
+      "shared": 6,
+      "strength": 0.75
+    },
+    {
+      "a": "src/models/transactions/mod.rs",
+      "b": "tests/transactions/mod.rs",
+      "either": 9,
+      "shared": 8,
+      "strength": 0.888889
+    },
+    {
+      "a": "tests/common/mod.rs",
+      "b": "tests/transactions/mod.rs",
+      "either": 9,
+      "shared": 6,
+      "strength": 0.666667
+    }
+  ],
+  "parameters": {
+    "appliedChangesetLimit": 50,
+    "changeset": 50,
+    "changesetFraction": 0.25,
+    "cohesionDrop": 0.2,
+    "couplingPopulation": "source",
+    "fallenShared": 3,
+    "floor": "fallen",
+    "floorHeld": false,
+    "floorTrigger": "both",
+    "headDate": "2026-12-05T15:40:24-05:00",
+    "inScopeFiles": 547,
+    "pinnedStart": null,
+    "priorFloor": null,
+    "qualifyingCommits": 24,
+    "qualifyingMinimum": 30,
+    "revisions": 5,
+    "shared": 10,
+    "sharedFloorUsed": 3,
+    "since": "2026-06-08T20:40:24.000Z",
+    "sourceExtensions": [
+      ".js",
+      ".mjs",
+      ".cjs",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".mts",
+      ".cts",
+      ".py",
+      ".rs",
+      ".gd"
+    ],
+    "sourceFileReach": 20,
+    "sourceFileRise": 25,
+    "sourceFilesReachingStrongFloor": 0,
+    "strength": 0.5,
+    "windowDays": 180
+  },
+  "strengthDefinition": "strength is the shared qualifying commits divided by either. either is the number of qualifying commits that touch either file."
+}
